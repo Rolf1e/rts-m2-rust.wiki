@@ -1,3 +1,3 @@
-- [Core]()
-- [Server]()
-- [Front]()
+- [Core](https://github.com/Rolf1e/rts-m2-rust/wiki/Core)
+- [Server](https://github.com/Rolf1e/rts-m2-rust/wiki/Server)
+- [Front](https://github.com/Rolf1e/rts-m2-rust/wiki/Front)
